@@ -335,6 +335,63 @@
                 </div>
                 <div class="project-card">
                     <div class="project-image">
+                        <img src="./image/p-markdown.svg" alt="Markdown editor (demo project)" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://a7med-s2mir.github.io/markdown-editor/" class="project-link"><i class="fas fa-external-link-alt"></i></a><a href="https://github.com/a7med-s2mir/markdown-editor" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>
+                            <span data-lang="ar">محرر Markdown (مشروع تجريبي)</span>
+                            <span data-lang="en" style="display: none;">Markdown editor (demo project)</span>
+                        </h3>
+                        <p>
+                            <span data-lang="ar">معاينة فورية وعدّاد كلمات وتحميل بمحلل آمن و6 اختبارات.</span>
+                            <span data-lang="en" style="display: none;">Live preview, word count, download, with a safe parser and 6 tests.</span>
+                        </p>
+                        <div class="project-tags"><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./image/p-focus.svg" alt="Focus timer and habit tracker (demo project)" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://a7med-s2mir.github.io/pomodoro-timer/" class="project-link"><i class="fas fa-external-link-alt"></i></a><a href="https://github.com/a7med-s2mir/pomodoro-timer" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>
+                            <span data-lang="ar">مؤقت تركيز ومتتبع عادات (مشروع تجريبي)</span>
+                            <span data-lang="en" style="display: none;">Focus timer and habit tracker (demo project)</span>
+                        </h3>
+                        <p>
+                            <span data-lang="ar">مؤقت بومودورو بحلقة تقدم ومتتبع عادات لـ7 أيام.</span>
+                            <span data-lang="en" style="display: none;">Pomodoro timer with progress ring and a 7-day habit tracker.</span>
+                        </p>
+                        <div class="project-tags"><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./image/p-shortener.svg" alt="URL shortener (demo project)" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://ahmad-url-shortener.onrender.com/" class="project-link"><i class="fas fa-external-link-alt"></i></a><a href="https://github.com/a7med-s2mir/url-shortener" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>
+                            <span data-lang="ar">مختصر روابط (مشروع تجريبي)</span>
+                            <span data-lang="en" style="display: none;">URL shortener (demo project)</span>
+                        </h3>
+                        <p>
+                            <span data-lang="ar">API وصفحة بـ Express: تحقق وأسماء مخصصة وعدّاد نقرات و5 اختبارات.</span>
+                            <span data-lang="en" style="display: none;">Express API and page: validation, custom aliases, click counts, 5 tests.</span>
+                        </p>
+                        <div class="project-tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">REST API</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
                         <img src="./image/p-weather.svg" alt="Weather dashboard (demo project)" class="project-img">
                         <div class="project-overlay">
                             <a href="https://a7med-s2mir.github.io/weather-dashboard/" class="project-link"><i class="fas fa-external-link-alt"></i></a><a href="https://github.com/a7med-s2mir/weather-dashboard" class="project-link"><i class="fab fa-github"></i></a>
@@ -446,7 +503,7 @@ th(localStorage.getItem('theme')||'light');
 document.getElementById('themeToggle').onclick=()=>th(b.getAttribute('data-theme')==='dark'?'light':'dark');
 
 (function(){
-var T={'dev-hub-platform':'fs','minierp':'fs','rest-api-bookstore':'fs','clinic':'web','restaurant':'web','bilc-kfs':'web','kexperts':'web','Project-Quran':'web','expense-cli':'cli','game-2048':'game'};
+var T={'dev-hub-platform':'fs','minierp':'fs','rest-api-bookstore':'fs','url-shortener':'fs','clinic':'web','restaurant':'web','bilc-kfs':'web','kexperts':'web','Project-Quran':'web','expense-cli':'cli','game-2048':'game'};
 var L=[['all','الكل','All'],['fs','Full-stack','Full-stack'],['web','مواقع','Websites'],['app','تطبيقات ويب','Web apps'],['game','ألعاب','Games'],['cli','سطر أوامر','CLI']];
 var cards=[].slice.call(document.querySelectorAll('.projects-grid .project-card'));
 cards.forEach(function(c){var h=(c.querySelector('a')||{}).href||'',t='app';Object.keys(T).forEach(function(k){if(h.indexOf(k)>-1)t=T[k]});c.dataset.type=t});
