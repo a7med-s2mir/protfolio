@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlRoot">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كل المشاريع | أحمد سمير</title>
+    <link rel="shortcut icon" href="./image/logo1.PNG" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>.all-projects{padding:120px 0 80px}.back{display:inline-block;margin-bottom:2rem;color:var(--accent-primary);text-decoration:none}.group-title{margin:2.5rem 0 1.2rem;font-size:1.4rem}</style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand"><h2><a href="index.html" style="color:inherit;text-decoration:none">
+                <span data-lang="ar">أحمد سمير</span><span data-lang="en" style="display:none;">Ahmed Samir</span></a></h2></div>
+            <div class="nav-controls">
+                <button class="language-toggle" id="languageToggle"><i class="fas fa-language"></i> <span id="langLabel">EN</span></button>
+                <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon" id="themeIcon"></i></button>
+            </div>
+        </div>
+    </nav>
+    <section class="all-projects">
+        <div class="container">
+            <a class="back" href="index.html#projects"><span data-lang="ar">&larr; الرجوع للصفحة الرئيسية</span><span data-lang="en" style="display:none;">&larr; Back to home</span></a>
+            <h2 class="section-title"><span data-lang="ar">كل المشاريع</span><span data-lang="en" style="display:none;">All Projects</span></h2>
+            <p style="text-align:center;color:var(--text-secondary);margin-bottom:2rem">
+                <span data-lang="ar">المشاريع المكتوب عليها (تجريبي) هي مشاريع شخصية للتعلم والعرض وليست شغل عملاء.</span>
+                <span data-lang="en" style="display:none;">Projects marked (demo) are personal projects built for learning and showcase, not client work.</span></p>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./image/p-devhub.svg" alt="DevHub: Full-Stack Learning Platform" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://dev-hub-platform-gjr0.onrender.com" class="project-link"><i class="fas fa-external-link-alt"></i></a><a href="https://github.com/a7med-s2mir/DevHub" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>
+                            <span data-lang="ar">DevHub: منصة تعليمية متكاملة</span>
+                            <span data-lang="en" style="display: none;">DevHub: Full-Stack Learning Platform</span>
+                        </h3>
+                        <p>
+                            <span data-lang="ar">منصة كورسات أونلاين بثلاث لوحات: أدمن ومدرب وطالب.</span>
+                            <span data-lang="en" style="display: none;">Online course platform with admin, instructor and student dashboards.</span>
+                        </p>
+                        <div class="project-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">REST API</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./image/p-minierp.svg" alt="MiniERP: Inventory & Sales (demo project)" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://minierp-nodejs.onrender.com" class="project-link"><i class="fas fa-external-link-alt"></i></a><a href="https://github.com/a7med-s2mir/minierp-nodejs" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>
+                            <span data-lang="ar">MiniERP: نظام إدارة مخزون ومبيعات (مشروع تجريبي)</span>
+                            <span data-lang="en" style="display: none;">MiniERP: Inventory & Sales (demo project)</span>
+                        </h3>
+                        <p>
+                            <span data-lang="ar">منتجات ومخزون وعملاء وفواتير ولوحة تحكم، مع اختبارات آلية.</span>
+                            <span data-lang="en" style="display: none;">Products, stock, customers, invoices and a dashboard, with automated tests.</span>
+                        </p>
+                        <div class="project-tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">SQLite</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./image/p-clinic.svg" alt="Dental Clinic Website (demo)" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://a7med-s2mir.github.io/clinic-website-demo/" class="project-link"><i class="fas fa-external-link-alt"></i></a><a href="https://github.com/a7med-s2mir/clinic-website-demo" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>
+                            <span data-lang="ar">موقع عيادة أسنان (نموذج)</span>
+                            <span data-lang="en" style="display: none;">Dental Clinic Website (demo)</span>
+                        </h3>
+                        <p>
+                            <span data-lang="ar">موقع بالعربي والإنجليزي وحجز عن طريق واتساب.</span>
+                            <span data-lang="en" style="display: none;">Bilingual site with WhatsApp booking.</span>
+                        </p>
+                        <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./image/p-expense.svg" alt="Expense CLI: terminal expense tracker (demo program)" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://github.com/a7med-s2mir/expense-cli" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>
+                            <span data-lang="ar">Expense CLI: متتبع مصروفات من التيرمنال (برنامج تجريبي)</span>
+                            <span data-lang="en" style="display: none;">Expense CLI: terminal expense tracker (demo program)</span>
+                        </h3>
+                        <p>
+                            <span data-lang="ar">برنامج بدون مكتبات: إضافة مصروفات وملخص شهري وتصدير CSV.</span>
+                            <span data-lang="en" style="display: none;">Dependency-free program: add expenses, monthly summary and CSV export.</span>
+                        </p>
+                        <div class="project-tags"><span class="tag">Node.js</span><span class="tag">CLI</span><span class="tag">Tests</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./image/3.png" alt="British International Institute Website" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://bilc-kfs.com/" class="project-link"><i class="fas fa-external-link-alt"></i></a><a href="https://github.com/a7med-s2mir/Project_British-Institute" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>
+                            <span data-lang="ar">موقع المركز الدولي البريطاني</span>
+                            <span data-lang="en" style="display: none;">British International Institute Website</span>
+                        </h3>
+                        <p>
+                            <span data-lang="ar">موقع معهد تعليمي</span>
+                            <span data-lang="en" style="display: none;">Educational Institute Website</span>
+                        </p>
+                        <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./image/15.png" alt="Educational Platform" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://academy.kexperts.sa/" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>
+                            <span data-lang="ar">منصة تعليمية</span>
+                            <span data-lang="en" style="display: none;">Educational Platform</span>
+                        </h3>
+                        <p>
+                            <span data-lang="ar">يُقدّم الموقع دورات أونلاين في مجالات متنوعة</span>
+                            <span data-lang="en" style="display: none;">The website offers online courses in various fields</span>
+                        </p>
+                        <div class="project-tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./image/9.png" alt="Holy Quran Website" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://a7med-s2mir.github.io/Project-Quran/" class="project-link"><i class="fas fa-external-link-alt"></i></a><a href="https://github.com/a7med-s2mir/Project-Quran" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>
+                            <span data-lang="ar">موقع قران كريم</span>
+                            <span data-lang="en" style="display: none;">Holy Quran Website</span>
+                        </h3>
+                        <p>
+                            <span data-lang="ar">موقع لتشغيل وحفظ القران الكريم</span>
+                            <span data-lang="en" style="display: none;">Website for playing and memorizing the Holy Quran</span>
+                        </p>
+                        <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+<script>
+const root=document.getElementById('htmlRoot');
+function setLang(l){localStorage.setItem('language',l);root.lang=l;root.dir=l==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-lang]').forEach(e=>{e.style.display=e.dataset.lang===l?(e.tagName==='SPAN'||e.tagName==='A'?'inline':''):'none'});
+ document.getElementById('langLabel').textContent=l==='ar'?'EN':'AR';
+ document.title=l==='ar'?'كل المشاريع | أحمد سمير':'All Projects | Ahmed Samir';}
+let lang=localStorage.getItem('language')||'ar';setLang(lang);
+document.getElementById('languageToggle').onclick=()=>{lang=lang==='ar'?'en':'ar';setLang(lang)};
+const b=document.body,ic=document.getElementById('themeIcon');
+function th(t){b.setAttribute('data-theme',t);localStorage.setItem('theme',t);ic.className=t==='dark'?'fas fa-sun':'fas fa-moon'}
+th(localStorage.getItem('theme')||'light');
+document.getElementById('themeToggle').onclick=()=>th(b.getAttribute('data-theme')==='dark'?'light':'dark');
+</script>
+</body>
+</html>
