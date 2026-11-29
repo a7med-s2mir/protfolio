@@ -468,6 +468,44 @@
                 </div>
                 <div class="project-card">
                     <div class="project-image">
+                        <img src="./image/p-caredesk.svg" alt="CareDesk clinic management system (demo project)" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://a7med-s2mir.github.io/caredesk-clinic/" class="project-link"><i class="fas fa-external-link-alt"></i></a><a href="https://github.com/a7med-s2mir/caredesk-clinic" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>
+                            <span data-lang="ar">نظام إدارة عيادة CareDesk (مشروع تجريبي)</span>
+                            <span data-lang="en" style="display: none;">CareDesk clinic management system (demo project)</span>
+                        </h3>
+                        <p>
+                            <span data-lang="ar">مواعيد بقواعد منع التعارض، مرضى، أطباء، فواتير تلقائية من الزيارة، وصيدلية بمخزون وتنبيهات.</span>
+                            <span data-lang="en" style="display: none;">Appointments with clash rules, patients, doctors, bills created from visits, and a pharmacy with stock alerts.</span>
+                        </p>
+                        <div class="project-tags"><span class="tag">JavaScript</span><span class="tag">ERP</span><span class="tag">Tests</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./image/p-memory.svg" alt="Memory Match game (demo project)" class="project-img">
+                        <div class="project-overlay">
+                            <a href="https://a7med-s2mir.github.io/memory-match/" class="project-link"><i class="fas fa-external-link-alt"></i></a><a href="https://github.com/a7med-s2mir/memory-match" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>
+                            <span data-lang="ar">لعبة الذاكرة Memory Match (مشروع تجريبي)</span>
+                            <span data-lang="en" style="display: none;">Memory Match game (demo project)</span>
+                        </h3>
+                        <p>
+                            <span data-lang="ar">لعبة مطابقة كروت بحركة قلب ثلاثية الأبعاد ومستويين وأفضل نتيجة محفوظة.</span>
+                            <span data-lang="en" style="display: none;">Card matching game with 3D flip animation, two levels and a saved best score.</span>
+                        </p>
+                        <div class="project-tags"><span class="tag">JavaScript</span><span class="tag">CSS 3D</span><span class="tag">Animation</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
                         <img src="./image/p-weather.svg" alt="Weather dashboard (demo project)" class="project-img">
                         <div class="project-overlay">
                             <a href="https://a7med-s2mir.github.io/weather-dashboard/" class="project-link"><i class="fas fa-external-link-alt"></i></a><a href="https://github.com/a7med-s2mir/weather-dashboard" class="project-link"><i class="fab fa-github"></i></a>
@@ -579,7 +617,7 @@ th(localStorage.getItem('theme')||'light');
 document.getElementById('themeToggle').onclick=()=>th(b.getAttribute('data-theme')==='dark'?'light':'dark');
 
 (function(){
-var T={'dev-hub-platform':'fs','rest-api-bookstore':'fs','url-shortener':'fs','clinic':'web','restaurant':'web','bilc-kfs':'web','kexperts':'web','Project-Quran':'web','expense-cli':'cli','game-2048':'game','ahmad-erp':'fs','snake-game':'game','passgen-cli':'cli','tasks-cli':'cli','loglens-cli':'cli'};
+var T={'dev-hub-platform':'fs','rest-api-bookstore':'fs','url-shortener':'fs','clinic':'web','restaurant':'web','bilc-kfs':'web','kexperts':'web','Project-Quran':'web','expense-cli':'cli','game-2048':'game','ahmad-erp':'fs','snake-game':'game','passgen-cli':'cli','tasks-cli':'cli','loglens-cli':'cli','caredesk-clinic':'fs','memory-match':'game'};
 var L=[['all','الكل','All'],['fs','Full-stack','Full-stack'],['web','مواقع','Websites'],['app','تطبيقات ويب','Web apps'],['game','ألعاب','Games'],['cli','سطر أوامر','CLI']];
 var cards=[].slice.call(document.querySelectorAll('.projects-grid .project-card'));
 cards.forEach(function(c){var h=(c.querySelector('a')||{}).href||'',t='app';Object.keys(T).forEach(function(k){if(h.indexOf(k)>-1)t=T[k]});c.dataset.type=t});
