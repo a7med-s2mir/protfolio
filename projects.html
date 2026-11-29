@@ -27,6 +27,7 @@
             <p style="text-align:center;color:var(--text-secondary);margin-bottom:2rem">
                 <span data-lang="ar">المشاريع المكتوب عليها (تجريبي) هي مشاريع شخصية للتعلم والعرض وليست شغل عملاء.</span>
                 <span data-lang="en" style="display:none;">Projects marked (demo) are personal projects built for learning and showcase, not client work.</span></p>
+            <div id="pf" style="display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:2rem"></div>
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-image">
@@ -386,6 +387,18 @@ const b=document.body,ic=document.getElementById('themeIcon');
 function th(t){b.setAttribute('data-theme',t);localStorage.setItem('theme',t);ic.className=t==='dark'?'fas fa-sun':'fas fa-moon'}
 th(localStorage.getItem('theme')||'light');
 document.getElementById('themeToggle').onclick=()=>th(b.getAttribute('data-theme')==='dark'?'light':'dark');
+
+(function(){
+var T={'dev-hub-platform':'fs','minierp':'fs','clinic':'web','restaurant':'web','bilc-kfs':'web','kexperts':'web','Project-Quran':'web','expense-cli':'cli','game-2048':'game'};
+var L=[['all','الكل','All'],['fs','Full-stack','Full-stack'],['web','مواقع','Websites'],['app','تطبيقات ويب','Web apps'],['game','ألعاب','Games'],['cli','سطر أوامر','CLI']];
+var cards=[].slice.call(document.querySelectorAll('.projects-grid .project-card'));
+cards.forEach(function(c){var h=(c.querySelector('a')||{}).href||'',t='app';Object.keys(T).forEach(function(k){if(h.indexOf(k)>-1)t=T[k]});c.dataset.type=t});
+var bar=document.getElementById('pf');
+L.forEach(function(l){var b=document.createElement('button');b.type='button';b.dataset.f=l[0];b.innerHTML='<span data-lang="ar">'+l[1]+'</span><span data-lang="en" style="display:none">'+l[2]+'</span>';
+b.style.cssText='border:1px solid var(--accent-primary);background:transparent;color:var(--text-primary);padding:.45rem 1rem;border-radius:999px;cursor:pointer;font:inherit';
+b.onclick=function(){cards.forEach(function(c){c.style.display=(l[0]==='all'||c.dataset.type===l[0])?'':'none'});[].forEach.call(bar.children,function(o){var on=o===b;o.style.background=on?'var(--accent-primary)':'transparent';o.style.color=on?'#fff':'var(--text-primary)'})};bar.appendChild(b)});
+bar.firstChild.click();setLang(localStorage.getItem('language')||'ar');
+})();
 </script>
 </body>
 </html>
